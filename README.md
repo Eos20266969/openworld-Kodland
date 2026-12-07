@@ -1,1 +1,2 @@
-# openworld-Kodland
+# openworld-Kodland;
+print("Hello world")
